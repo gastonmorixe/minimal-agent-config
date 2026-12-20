@@ -54,11 +54,11 @@ To try a change before you push it:
 
 ## What it contains
 
-| Export | File | Consumer line |
-| --- | --- | --- |
-| `@minimal-agent/config/biome` | `biome.json` | `"extends": ["@minimal-agent/config/biome"]` |
-| `@minimal-agent/config/oxlintrc.json` | `oxlintrc.json` | `"extends": ["./node_modules/@minimal-agent/config/oxlintrc.json"]` |
-| `@minimal-agent/config/tsconfig.json` | `tsconfig.base.json` | `"extends": "@minimal-agent/config/tsconfig.json"` |
+| Export                                | File                 | Consumer line                                                       |
+| ------------------------------------- | -------------------- | ------------------------------------------------------------------- |
+| `@minimal-agent/config/biome`         | `biome.json`         | `"extends": ["@minimal-agent/config/biome"]`                        |
+| `@minimal-agent/config/oxlintrc.json` | `oxlintrc.json`      | `"extends": ["./node_modules/@minimal-agent/config/oxlintrc.json"]` |
+| `@minimal-agent/config/tsconfig.json` | `tsconfig.base.json` | `"extends": "@minimal-agent/config/tsconfig.json"`                  |
 
 ## What is in the base, and why
 
@@ -223,7 +223,7 @@ Expect fallout, and fix it rather than pinning back:
 - New oxlint rules become errors. Decide per rule: fix the code, or disable it
   in the base with the reason in the commit message.
 - New `eslint-plugin-jsdoc` rules can require doc comments that were never
-  there. Add the comment; do not turn the rule off.
+  there. Add the comment. Do not turn the rule off.
 
 ## Verify a consumer
 
